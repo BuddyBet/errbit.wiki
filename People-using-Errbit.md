@@ -1,0 +1,14 @@
+## People using Errbit
+
+The following is (incomplete) list of people and companies around the world who use Errbit. Feel free to [edit this page](http://github.com/errbit/errbit/wikis/people-using-errbit/edit) and add your name to the list if you are using Errbit. 
+
+<small>Please also add **(YC)** if your company is a [Y Combinator startup](http://ycombinator.com/).</small>
+
+### Hong Kong
+
+ * [Crossroads Foundation](http://www.crossroads.org.hk/)
+
+### United States
+
+ * [Cloudfuji (YC)](http://cloudfuji.com)
+ * [ZenPayroll (YC)](http://zenpayroll.com)

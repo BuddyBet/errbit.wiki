@@ -4,6 +4,10 @@ The following is (incomplete) list of people and companies around the world who 
 
 Please also add **(YC)** if your company is a [Y Combinator startup](http://ycombinator.com/).
 
+### France
+
+* [shazino](http://www.shazino.com)
+
 ### Germany
 
  * [Nix-wie-weg<sup>®</sup>](http://www.nix-wie-weg.de)

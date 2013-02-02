@@ -12,3 +12,4 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Cloudfuji (YC)](http://cloudfuji.com)
  * [ZenPayroll (YC)](http://zenpayroll.com)
+ * [Object Lateral](http://objectlateral.com)

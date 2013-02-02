@@ -12,6 +12,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Crossroads Foundation](http://www.crossroads.org.hk/)
 
+### United Kingdom
+
+ * [rapporter.net](http://rapporter.net)
+
 ### United States
 
  * [Cloudfuji (YC)](http://cloudfuji.com)

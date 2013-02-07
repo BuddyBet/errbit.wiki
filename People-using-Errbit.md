@@ -4,6 +4,10 @@ The following is (incomplete) list of people and companies around the world who 
 
 Please also add **(YC)** if your company is a [Y Combinator startup](http://ycombinator.com/).
 
+### Australia
+
+ * [Flippa](flippa.com)
+
 ### France
 
 * [shazino](http://www.shazino.com)
@@ -19,12 +23,20 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 
+### Russia
+
+ * [Undev](http://undev.ru/)
+
 ### United Kingdom
 
  * [rapporter.net](http://rapporter.net)
 
 ### United States
 
+ * [12 Spokes](http://www.12spokes.com)
  * [Cloudfuji (YC)](http://cloudfuji.com)
  * [ZenPayroll (YC)](http://zenpayroll.com)
  * [Object Lateral](http://objectlateral.com)
+ * [PJKH, LLC](http://pjkh.com)
+ * [Concordia Publishing House](cph.org)
+ * [BME](http://www.brycemcdonnell.com)

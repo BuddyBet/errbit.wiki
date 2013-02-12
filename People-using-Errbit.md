@@ -40,3 +40,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [PJKH, LLC](http://pjkh.com)
  * [Concordia Publishing House](cph.org)
  * [BME](http://www.brycemcdonnell.com)
+
+### India
+
+ * [Fizzy Software](http://www.fizzysoftware.com/)

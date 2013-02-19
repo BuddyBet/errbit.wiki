@@ -20,6 +20,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Fizzy Software](http://www.fizzysoftware.com/)
 
+### Italy
+
+ * [DevInterface s.n.c.](http://www.devinterface.com/)
+
 ### Hong Kong
 
  * [Crossroads Foundation](http://www.crossroads.org.hk/)

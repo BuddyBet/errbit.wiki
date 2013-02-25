@@ -8,6 +8,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Flippa](flippa.com)
 
+### Belarus
+
+ * [Brainspec](http://brainspec.com/)
+
 ### France
 
 * [shazino](http://www.shazino.com)

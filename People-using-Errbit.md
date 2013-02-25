@@ -23,6 +23,8 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Italy
 
  * [DevInterface s.n.c.](http://www.devinterface.com/)
+ * [weLaika](http://welaika.com)
+ * [Cantiere Creativo s.n.c](http://cantierecreativo.net/)
 
 ### Hong Kong
 

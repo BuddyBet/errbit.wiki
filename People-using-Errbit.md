@@ -12,6 +12,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Brainspec](http://brainspec.com/)
 
+### Brazil
+
+* [Eventick](http://eventick.com.br/)
+
 ### France
 
 * [shazino](http://www.shazino.com)

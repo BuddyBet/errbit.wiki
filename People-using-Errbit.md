@@ -12,6 +12,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Brainspec](http://brainspec.com/)
 
+### Canada
+
+ * [UXGent](http://www.uxgent.co)
+
 ### Brazil
 
 * [Eventick](http://eventick.com.br/)

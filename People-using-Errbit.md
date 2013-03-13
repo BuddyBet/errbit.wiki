@@ -14,7 +14,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### Canada
 
- * [UXGent](http://www.uxgent.co)
+ * [UXGent Limited](http://www.uxgent.co)
 
 ### Brazil
 

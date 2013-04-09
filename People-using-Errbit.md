@@ -42,6 +42,9 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Crossroads Foundation](http://www.crossroads.org.hk/)
 
+### Malaysia
+ * [Mindvalley](http://www.mindvalley.com/)
+
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 

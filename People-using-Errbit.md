@@ -50,6 +50,8 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 
+### Poland
+ * [Holidio](http://holidio.pl/)
 ### Russia
 
  * [Undev](http://undev.ru/)

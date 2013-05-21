@@ -12,7 +12,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### Austria
 
- * [igumbi](igumbi.com)
+ * [igumbi](http://igumbi.com)
 
 ### Belarus
 

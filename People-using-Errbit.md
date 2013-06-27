@@ -79,3 +79,5 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [BME](http://www.brycemcdonnell.com)
  * [SessionM](http://www.sessionm.com)
  * [Renewable Funding](http://renewfund.com)
+ * [MakePlans - Online booking/scheduling](http://makeplans.net)
+ * [Schedulista](http://www.schedulista.com)

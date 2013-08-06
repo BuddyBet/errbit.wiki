@@ -9,6 +9,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Flippa](flippa.com)
  * [Learnable](https://learnable.com/)
  * [SitePoint](http://www.sitepoint.com/)
+ * [Fat Zebra](https://www.fatzebra.com.au/)
 
 ### Austria
 

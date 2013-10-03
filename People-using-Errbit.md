@@ -62,7 +62,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Undev](http://undev.ru/)
  * [Evrone](http://evrone.com/)
- * [NSA](http://nsa-ltd.ru/)
+ * [NSA Ltd.](http://nsa-ltd.ru/)
 
 ### United Kingdom
 

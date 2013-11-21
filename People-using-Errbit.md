@@ -30,6 +30,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### France
 
 * [shazino](http://www.shazino.com)
+* [Per Angusta](http://per-angusta.com)
 
 ### Germany
 

@@ -31,6 +31,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 * [shazino](http://www.shazino.com)
 * [Per Angusta](http://per-angusta.com)
+* [Studio Melipone](http://www.studiomelipone.eu)
 
 ### Germany
 

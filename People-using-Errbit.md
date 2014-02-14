@@ -61,6 +61,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Poland
  * [Holidio](http://holidio.pl/)
  * [eboo.pl](http://eboo.pl/)
+ * [miniCRM](http://minicrm.pl/)
 
 ### Russia
 

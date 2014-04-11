@@ -26,7 +26,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [UXGent Limited](http://www.uxgent.co)
  * [Shopify](http://shopify.com)
- * [De Marque](http://www.demarque.com/en)/[Cantook](http://cantook.com/en)
+ * [De Marque](http://www.demarque.com/en) / [Cantook](http://cantook.com/en)
 
 ### France
 

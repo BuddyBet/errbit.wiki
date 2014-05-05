@@ -70,6 +70,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Evrone](http://evrone.com/)
  * [NSA Ltd.](http://nsa-ltd.ru/)
 
+### Spain
+
+ * [Bolsanova](http://bolsanova.com/)
+
 ### Taiwan
 
  * [uknwoiknow](http://www.uknowiknow.com/)

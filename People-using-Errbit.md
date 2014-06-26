@@ -42,6 +42,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### India
 
  * [Fizzy Software](http://www.fizzysoftware.com/)
+ * [StudyPad](http://www.splashmath.com/)
 
 ### Italy
 

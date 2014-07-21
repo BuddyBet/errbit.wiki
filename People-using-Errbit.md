@@ -38,6 +38,8 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Nix-wie-weg<sup>®</sup>](http://www.nix-wie-weg.de)
  * [Tom's Gutscheine](http://www.tomsgutscheine.de)
+ * [Open Build Servicee](http://www.openbuildservice.org)
+ * [openSUSE](http://www.opensuse.org)
 
 ### India
 

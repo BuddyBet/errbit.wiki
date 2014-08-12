@@ -80,6 +80,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Taiwan
 
  * [uknwoiknow](http://www.uknowiknow.com/)
+ * [tixchart](http://www.tixchart.com/)
 
 ### United Kingdom
 

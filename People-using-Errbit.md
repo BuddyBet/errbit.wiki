@@ -62,6 +62,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
  * [Crossroads Foundation](http://www.crossroads.org.hk/)
 
+### Latvia
+
+* [MAK IT](http://makit.lv/)
+
 ### Malaysia
  * [Mindvalley](http://www.mindvalley.com/)
 

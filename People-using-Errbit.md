@@ -45,6 +45,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Tom's Gutscheine](http://www.tomsgutscheine.de)
  * [Open Build Service](http://www.openbuildservice.org)
  * [openSUSE](http://www.opensuse.org)
+ * [12Auto Group GmbH](http://www.12auto.de)
 
 ### India
 

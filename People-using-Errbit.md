@@ -2,6 +2,10 @@ The following is (incomplete) list of people and companies around the world who 
 
 Please also add **(YC)** if your company is a [Y Combinator startup](http://ycombinator.com/).
 
+### Argentina
+
+ * [Wolox](wolox.com.ar)
+
 ### Australia
 
  * [Flippa](flippa.com)

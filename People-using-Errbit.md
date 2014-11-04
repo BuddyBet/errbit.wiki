@@ -74,6 +74,9 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Malaysia
  * [Mindvalley](http://www.mindvalley.com/)
 
+### Netherlands
+ * [Shop2market](http://shop2market.com) 
+
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 

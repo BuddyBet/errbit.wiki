@@ -95,6 +95,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Spain
 
  * [Bolsanova](http://bolsanova.com/)
+ * [Foundum](http://www.foundum.com/)
 
 ### Taiwan
 

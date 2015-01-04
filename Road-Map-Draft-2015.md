@@ -11,3 +11,4 @@ We will upgrade Errbit to Rails 4.2.
 ## Unscheduled
 - Add an Airbrake v3 compatible API endpoint
 - Implement and/or document a better way to report client-side JavaScript errors
+- Recover the errbit.com domain name and install a marketing site

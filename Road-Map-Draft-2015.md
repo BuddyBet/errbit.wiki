@@ -7,3 +7,7 @@ Ruby 1.9.3 has reached the end of its life and [support will not continue beyond
 Adding and maintaining third party integrations for issue trackers and notification systems is starting to consume the majority of this project's available development resources. Starting with v0.4.0, Errbit will focus on maintaining and documenting a flexible plugin system and drop all official support for third party integration other than GitHub.
 
 We will upgrade Errbit to Rails 4.2.
+
+## Unscheduled
+- Add an Airbrake v3 compatible API endpoint
+- Implement and/or document a better way to report client-side JavaScript errors

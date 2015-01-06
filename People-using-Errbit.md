@@ -97,6 +97,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Bolsanova](http://bolsanova.com/)
  * [Foundum](http://www.foundum.com/)
 
+### Switzerland
+
+ * [ASMALLWORLD](https://www.asmallworld.com/)
+
 ### Taiwan
 
  * [uknwoiknow](http://www.uknowiknow.com/)

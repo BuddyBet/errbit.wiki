@@ -50,6 +50,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Open Build Service](http://www.openbuildservice.org)
  * [openSUSE](http://www.opensuse.org)
  * [12Auto Group GmbH](http://www.12auto.de)
+ * [BSQuared GmbH](http://www.bsquared.org)
 
 ### India
 

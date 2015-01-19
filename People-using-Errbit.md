@@ -86,6 +86,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [eboo.pl](http://eboo.pl/)
  * [miniCRM](http://minicrm.pl/)
  * [Digitalheads](http://digitalheads.pl/)
+ * [Visuality](http://www.visuality.pl/)
 
 ### Russia
 

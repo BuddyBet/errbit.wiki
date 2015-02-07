@@ -42,7 +42,8 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 * [shazino](http://www.shazino.com)
 * [Per Angusta](http://per-angusta.com)
 * [Studio Melipone](http://www.studiomelipone.eu)
-* [#moozen](https://www.moozen.com)
+* [moozenapps](https://www.moozen.com)
+
 ### Germany
 
  * [Nix-wie-weg<sup>®</sup>](http://www.nix-wie-weg.de)

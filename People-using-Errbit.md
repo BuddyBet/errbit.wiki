@@ -4,7 +4,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### Argentina
 
- * [Wolox](http://wolox.com.ar)
+ * [Wolox](http://www.woloxamerica.com/)
 
 ### Australia
 

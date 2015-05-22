@@ -33,6 +33,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [Shopify](http://shopify.com)
  * [De Marque](http://www.demarque.com/en) / [Cantook](http://www.cantook.com/en)
  * [PetroFeed](http://www.petrofeed.com)
+ * [Brewhouse](http://brewhouse.io)
 
 ### Czech Republic
 

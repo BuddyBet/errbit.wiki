@@ -38,6 +38,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Czech Republic
 
  * [NetBrick s.r.o.](http://netbrick.eu/)
+ * [IT Lab czech s.r.o.](http://itlab.cz/)
 
 ### France
 

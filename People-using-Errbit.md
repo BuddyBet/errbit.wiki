@@ -90,6 +90,9 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 ### Norway
  * [MakePlans - Online booking/scheduling](http://makeplans.net)
 
+### Pakistan
+ * [Epicbuzz](http://www.epicbuzz.net/)
+
 ### Poland
  * [Holidio](http://holidio.pl/)
  * [eboo.pl](http://eboo.pl/)

@@ -84,6 +84,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### Mexico
  * [Hash Labs](https://www.hashlabs.com/)
+ * [INFOTEC](https://www.infotec.mx/)
 
 ### Netherlands
  * [Shop2market](http://shop2market.com) 

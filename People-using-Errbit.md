@@ -131,6 +131,7 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
 
 ### United States
 
+ * [New Leaders](https://newleaders.com)
  * [Klick Push](http://www.klickpush.com)
  * [iFixit](http://www.ifixit.com)
  * [ThreatSim](http://www.threatsim.com)

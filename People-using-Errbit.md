@@ -110,6 +110,10 @@ Please also add **(YC)** if your company is a [Y Combinator startup](http://ycom
  * [BrandyMint LLC](http://brandymint.ru/)
  * [ITBeaver](http://itbeaver.co/)
 
+### South Africa
+
+ * [Leaply](https://leap.ly/)
+
 ### Spain
 
  * [Bolsanova](http://bolsanova.com/)
